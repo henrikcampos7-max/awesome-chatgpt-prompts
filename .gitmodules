@@ -1,0 +1,6 @@
+[submodule "projetos/compreender-inteligencia-artificial/referencias/receita-de-prompts-para-criar-ebook"]
+	path = projetos/compreender-inteligencia-artificial/referencias/receita-de-prompts-para-criar-ebook
+	url = https://github.com/mikaelboff/receita-de-prompts-para-criar-ebook.git
+[submodule "projetos/compreender-inteligencia-artificial/referencias/prompts-recipe-to-create-a-ebook"]
+	path = projetos/compreender-inteligencia-artificial/referencias/prompts-recipe-to-create-a-ebook
+	url = https://github.com/felipeAguiarCode/prompts-recipe-to-create-a-ebook.git
